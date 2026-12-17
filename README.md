@@ -30,7 +30,7 @@ the JPEG block grid, resampling).
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone REPO-URL
 cd PeriodicPatternLocalization
 python -m venv .venv && source .venv/bin/activate
 pip install -e .            # or: pip install -r requirements.txt
@@ -123,6 +123,20 @@ if r.usable:
 pip install -e .[test]
 pytest
 ```
+
+## Trace-style forgeries
+
+The 648 forgeries of the article that differ from their host in a single cue (CFA grid, demosaicing
+algorithm, noise level, JPEG grid, JPEG quality, or a mix) are available at DATA-URL.
+`scripts/trace_generate.py` regenerates them from RAW images with the scripts of the Trace database
+(https://github.com/qbammey/trace).
+
+## Citation
+
+If you use this code, please cite the article:
+
+> E. González-Fernández, *Training-Free Image Manipulation Localization via Periodic Artifact Patterns of
+> the Noise Residual*, submitted to Signal Processing.
 
 ## License
 
