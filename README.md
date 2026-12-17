@@ -30,7 +30,7 @@ the JPEG block grid, resampling).
 ## Installation
 
 ```bash
-git clone REPO-URL
+git clone https://github.com/egonzalez1989/PeriodicPatternLocalization.git
 cd PeriodicPatternLocalization
 python -m venv .venv && source .venv/bin/activate
 pip install -e .            # or: pip install -r requirements.txt
