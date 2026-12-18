@@ -127,7 +127,7 @@ pytest
 ## Trace-style forgeries
 
 The 648 forgeries of the article that differ from their host in a single cue (CFA grid, demosaicing
-algorithm, noise level, JPEG grid, JPEG quality, or a mix) are available at DATA-URL.
+algorithm, noise level, JPEG grid, JPEG quality, or a mix) are available at https://doi.org/10.17632/sydvnfpsvm.1 (Mendeley Data, CC BY-NC 4.0).
 `scripts/trace_generate.py` regenerates them from RAW images with the scripts of the Trace database
 (https://github.com/qbammey/trace).
 
